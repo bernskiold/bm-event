@@ -26,6 +26,7 @@ class DataStoresTest extends TestCase {
 		$this->assertTrue( $type->show_in_rest );
 		$this->assertSame( 'sessions', $type->rewrite['slug'] );
 		$this->assertSame( 'dashicons-schedule', $type->menu_icon );
+		$this->assertFalse( $type->randomable );
 		$this->assertTrue( post_type_supports( 'session', 'editor' ) );
 		$this->assertTrue( post_type_supports( 'session', 'revisions' ) );
 		$this->assertFalse( post_type_supports( 'session', 'thumbnail' ) );
@@ -39,6 +40,7 @@ class DataStoresTest extends TestCase {
 		$this->assertTrue( $type->show_in_rest );
 		$this->assertSame( 'speakers', $type->rewrite['slug'] );
 		$this->assertTrue( post_type_supports( 'speaker', 'thumbnail' ) );
+		$this->assertFalse( $type->randomable );
 	}
 
 	public function test_post_types_use_their_own_capabilities(): void {

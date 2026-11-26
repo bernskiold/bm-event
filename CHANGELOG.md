@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+### Requirements
+
+- Tested up to WordPress 7.2 and PHP 8.6.
+
+### Changed
+
+- Sessions and speakers are no longer part of the WordPress 7.2 random content redirects (`/random/sessions/`, `/random/speakers/` and `/random/tracks/{term}/`).
+
+### Development
+
+- PHPUnit now also runs on PHP 8.6 against the latest WordPress. `bin/install-wp-tests.sh` accepts pre-release versions. It takes the test library from wordpress-develop when wp-phpunit has no matching package.
+
 ## 2.0.0 - 2026-11-07
 
 ### Requirements
