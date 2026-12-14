@@ -54,7 +54,7 @@
     "@wordpress/dependency-extraction-webpack-plugin": "^7.1.0",
     "@wordpress/i18n": "^7.1.0",
     "@wordpress/primitives": "^5.1.0",
-    "@wordpress/scripts": "^37.1.0",
+    "@wordpress/scripts": "^37.3.0",
     "fast-glob": "^3.3.3",
     "globals": "^17.14.0",
     "jsdom": "^31.0.0",
