@@ -152,6 +152,7 @@ class Session extends Abstracts\Custom_Post_Type {
 			],
 			'exclude_from_search' => false,
 			'publicly_queryable'  => true,
+			'randomable'          => false, // Keep out of the WordPress 7.2 random content redirects.
 			'delete_with_user'    => null,
 			'show_in_rest'        => true, // Required for Gutenberg.
 			'capabilities'        => self::get_capabilities(),

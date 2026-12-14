@@ -20,3 +20,12 @@ jobs:
             wp-versions: '["7.0","latest"]'
             js-unit: true
             check-dist: true
+
+    # PHP 8.6 runs only against WordPress 7.2 and later. WordPress 7.0 core
+    # calls spl_object_hash(), which PHP 8.6 deprecates, and the shared
+    # workflow cannot exclude PHP x WP pairs from one matrix.
+    tests-php-8-6:
+        uses: bernskiold/.github/.github/workflows/wordpress-plugin-tests.yml@main
+        with:
+            php-versions: '["8.6"]'
+            wp-versions: '["latest"]'
